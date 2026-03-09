@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | MBBSMC Mirpur</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .contact-item i {
+            font-size: 1.5rem;
+            color: var(--clr-accent);
+            background: var(--clr-bg-alt);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .contact-item h4 {
+            color: var(--clr-primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .contact-item p {
+            color: var(--clr-text-muted);
+        }
+
+        .contact-form {
+            background: var(--clr-white);
+            padding: 3rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+            border: 1px solid #f0f0f0;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--clr-primary);
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid #eee;
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            background: #fafafa;
+            transition: var(--transition-smooth);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--clr-primary);
+            background: #fff;
+            box-shadow: 0 0 0 4px rgba(0, 77, 64, 0.05);
+        }
+
+        .map-section {
+            margin-top: 5rem;
+            height: 450px;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+        }
+
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header glass" id="header">
+        <div class="container header-content">
+            <div class="logo-area">
+                <img src="img/logo.png" alt="MBBSMC Logo" style="height: 60px; width: auto;">
+                <div class="logo-text">
+                    <span class="college-name">MBBSMC Mirpur</span>
+                    <span class="tagline">Excellence in Medical Science</span>
+                </div>
+            </div>
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="departments.html" class="nav-link">Departments</a></li>
+                    <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                    <li><a href="news.html" class="nav-link">News</a></li>
+                    <li><a href="contact.html" class="btn btn-primary"
+                            style="padding: 0.6rem 1.5rem; margin-left: 1rem;">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="reveal">Get in Touch</h1>
+                <div class="breadcrumb reveal">
+                    <a href="index.html">Home</a> / <span>Contact Us</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info-area reveal">
+                        <h2 class="section-title">Contact Information</h2>
+                        <div class="divider"></div>
+                        <p style="margin-bottom: 3rem;">Our administrative office is open from Monday to Friday, 8:00 AM
+                            to 4:00 PM. For urgent admission inquiries, please call our helpline.</p>
+
+                        <div class="contact-item reveal">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h4>Our Location</h4>
+                                <p>New City, Mirpur, Azad Jammu & Kashmir, 10250, Pakistan</p>
+                            </div>
+                        </div>
+                        <div class="contact-item reveal">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h4>Phone Numbers</h4>
+                                <p>+92 (5827) 927161 (Admin Office)<br>+92 (5827) 927162 (Student Affairs)</p>
+                            </div>
+                        </div>
+                        <div class="contact-item reveal">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h4>Email Addresses</h4>
+                                <p>info@mbbsmc.edu.pk (General)<br>admissions@mbbsmc.edu.pk (Enrolment)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-area reveal">
+                        <form class="contact-form">
+                            <h3 style="margin-bottom: 2rem; color: var(--clr-primary);">Send us a Message</h3>
+                            <div class="form-group">
+                                <label>Full Name</label>
+                                <input type="text" placeholder="e.g. Ali Ahmed">
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="e.g. ali@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label>Subject</label>
+                                <input type="text" placeholder="Admission Inquiry / General Question">
+                            </div>
+                            <div class="form-group">
+                                <label>Message</label>
+                                <textarea rows="6" placeholder="How can we assist you today?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary"
+                                style="width: 100%; border-radius: var(--radius-sm);">Submit Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="map-section reveal">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3316.216830123456!2d73.7483!3d33.1481!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391ff18d9f1b0a8f%3A0x7d8a6b6b6b6b6b6b!2sMBBS%20Medical%20College%20Mirpur!5e0!3m2!1sen!2s!4v1620000000000!5m2!1sen!2s"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer section-padding bg-primary">
+        <div class="container footer-grid">
+            <div class="footer-info reveal">
+                <h3 class="footer-title">MBBSMC Mirpur</h3>
+                <p>Leading medical education in Azad Jammu & Kashmir. Dedicated to clinical excellence and research.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links reveal">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="news.html">Latest News</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact reveal">
+                <h3 class="footer-title">Contact Us</h3>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> Mirpur, Azad Jammu & Kashmir, Pakistan</li>
+                    <li><i class="fa-solid fa-phone"></i> +92 (5827) 927161</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@mbbsmc.edu.pk</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Mohtarma Benazir Bhutto Shaheed Medical College. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
